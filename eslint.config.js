@@ -57,5 +57,12 @@ export default tseslint.config(
       "@typescript-eslint/consistent-type-imports": "off",
     },
   },
+  {
+    // Node processes that log to stdout on purpose
+    files: ["server/**/*.ts", "test/globalSetup.ts"],
+    rules: {
+      "no-console": "off",
+    },
+  },
   storybook.configs["flat/recommended"],
 );

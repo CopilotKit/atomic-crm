@@ -24,5 +24,9 @@
   "devDependencies": {
     "@types/papaparse": "^5.3.16",
     "tsx": "^4"
+  },
+  "overrides": {
+    "graphql-scalars": "^2.0.1",
+    "undici": "^6.29.2"
   }
 }
