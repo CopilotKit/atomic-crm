@@ -18,7 +18,8 @@
     "tailwindcss": "^4.1.14"
   },
   "devDependencies": {
-    "gh-pages": "^6.3.0"
+    "gh-pages": "^6.3.0",
+    "typescript": "^5.9.3"
   },
   "overrides": {
     "css-select": "^7.0.0"
