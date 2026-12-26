@@ -19,5 +19,8 @@
   },
   "devDependencies": {
     "gh-pages": "^6.3.0"
+  },
+  "overrides": {
+    "css-select": "^7.0.0"
   }
 }
