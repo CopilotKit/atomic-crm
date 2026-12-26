@@ -49,7 +49,7 @@ interface ForecastCardProps {
   status: string;
 }
 
-function ForecastCard({ args, respond, status }: ForecastCardProps) {
+function ForecastCard({ args, respond }: ForecastCardProps) {
   const { data: identity } = useGetIdentity({ staleTime: 0 });
   const isAdmin = !!(identity as { administrator?: boolean })?.administrator;
 
